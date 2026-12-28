@@ -38,4 +38,4 @@ A business card is often the first physical impression of a brand. This portfoli
 
 ---
 
-Designed by [Naim Rahman](https://nrnaim.com) · [GitHub @nrnaimx](https://github.com/nrnaimx)
+Made by [Naim Rahman](https://www.nrnaim.com) · [GitHub @nrnaimx](https://github.com/nrnaimx)
